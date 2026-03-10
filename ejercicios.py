@@ -123,4 +123,57 @@ No copies soluciones de internet: intenta razonar cada ejercicio.
     Salir
 
     Usa menú.
+
+
+### Ejercicios con módulos ###
+
+1. Usando el módulo math
+    Crea un programa que:
+    Pida al usuario un número.
+    Muestre:
+    la raíz cuadrada
+    el número elevado al cuadrado
+    el valor de π multiplicado por el número.
+
+2. Usando el módulo random
+Crea un programa que simule lanzar un dado.
+El programa debe mostrar un número aleatorio entre 1 y 6.
+
+3. Generador de contraseñas
+Crea un programa que genere una contraseña aleatoria de 10 caracteres.
+
+La contraseña debe incluir:
+letras mayúsculas
+letras minúsculas
+números
+Debes usar los módulos:
+random
+string
+
+3. Número aleatorio en un rango
+
+Crea un programa que:
+Pida al usuario un número mínimo.
+Pida un número máximo.
+Genere un número aleatorio dentro de ese rango.
+Debes usar el módulo:
+random
+
+4. Organizador de fecha
+
+Crea un programa que muestre:
+fecha actual
+día
+mes
+año
+hora actual
+
+5. Escribe una función que genere un random_user_id de seis caracteres/dígitos
+6. Modifica la tarea anterior. Declara una función llamada user_id_gen_by_user. 
+No acepta argumentos, pero pide dos entradas: una es la cantidad de caracteres 
+por ID y la otra es cuántos IDs generar.
+
 '''
+
+
+
